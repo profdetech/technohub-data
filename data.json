@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:01:38.513Z",
+  "updatedAt": "2026-12-11T17:32:47.535Z",
   "source": "TechnoHub Google Sheets Export",
   "sheets": {
     "Sujets": [
@@ -48,7 +48,7 @@
         "theme_principal": "Énergie renouvelable & Analyse fonctionnelle",
         "mots_cles": "Turbine, Alternateur, Énergie renouvelable, Analyse fonctionnelle, Chaîne d'énergie",
         "description": "Production d'électricité à partir du courant d'un cours d'eau. Étude de la turbine, de l'alternateur, du diagramme des exigences et du bilan énergétique.",
-        "url_sujet": "https://collegelouisemichel.net/documents/3eme/brevet/Hydrolienne-sujet.pdf",
+        "url_sujet": "https://sti.eduscol.education.fr/technologie-college/concours-examens/sujet-dnb-2017-metropole#fichiers-liens:~:text=Sujet%200%20juin,link%20is%20external)",
         "url_corrige": "https://collegelouisemichel.net/documents/3eme/brevet/Hydrolienne-correction.pdf",
         "bareme": "25 pts",
         "theme_filtre": "Énergies & Environnement",
@@ -984,7 +984,7 @@
         "theme_principal": "Nautisme & Énergie électrique",
         "mots_cles": "Propulsion électrique, Batterie, Moteur électrique, Chaîne d'énergie",
         "description": "Analyse technique et énergétique d'un système de surf à propulsion électrique (session 2025 Polynésie série professionnelle).",
-        "url_sujet": "https://benprofparticulier.fr/annales/brevet/2025/brevet-2025-sciences-serie-professionnelle-polynesie-francaise.pdf",
+        "url_sujet": "https://ww2.ac-poitiers.fr/sc_phys/sites/sc_phys/IMG/pdf/25proscpo1.pdf",
         "url_corrige": "",
         "bareme": "25 pts",
         "theme_filtre": "Mobilité & Transports",
