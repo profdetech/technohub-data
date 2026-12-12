@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:16:42.227Z",
+  "updatedAt": "2026-12-12T07:24:15.144Z",
   "source": "TechnoHub Google Sheets Export",
   "sheets": {
     "Sujets": [
@@ -1045,7 +1045,7 @@
         "url_annexe": "",
         "url_bareme": "",
         "url_editable": "",
-        "connaissances_dnb": "fonction technique, Critères de choix, critères de performance, schéma, graphique, algorithme, documentation technique, Grandeurs mesurées, protocole expérimental, instruments de mesure, capteurs, panneau solaire, Chaîne d'énergie, alimenter, distribuer, convertir, transmettre, batterie, moteur, motorisation, rotation, Chaîne d'information, acquisition, traitement, communication, transmission sans fil, Algorithmique, programmation, variables, instruction conditionnelle, Programmation des OST, programmation par blocs, validation"
+        "connaissances_dnb": "Fonctions, solutions, constituants de la chaine d’énergie, L’assemblage de constituants, La performance des OST, La programmation d’une nouvelle fonctionnalité"
       }
     ],
     "toulouse": [
