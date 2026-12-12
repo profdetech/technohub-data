@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:35:04.915Z",
+  "updatedAt": "2026-12-12T07:39:53.104Z",
   "source": "TechnoHub Google Sheets Export",
   "sheets": {
     "Sujets": [
@@ -840,9 +840,9 @@
         "theme_principal": "Objets connectés (IoT) & Santé",
         "mots_cles": "Bluetooth, IoT, Batterie, Chaîne d'information, Analyse fonctionnelle",
         "description": "Étude d'une montre connectée de suivi d'activité et de santé. Analyse du besoin, des capteurs embarqués, de la chaîne d'information et de la transmission des données.",
-        "url_sujet": "https://www.pedagogie.ac-aix-marseille.fr/jcms/c_11250486/fr/sujet-dnb-pro-2024-nouvelle-caledonie",
+        "url_sujet": "https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2025-01/24proscmeag3__2_.pdf",
         "url_corrige": "",
-        "bareme": "50 pts",
+        "bareme": "25 pts",
         "theme_filtre": "Santé & Sport",
         "url_annexe": "",
         "url_bareme": "",
