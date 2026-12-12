@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:32:47.535Z",
+  "updatedAt": "2026-12-12T07:16:42.227Z",
   "source": "TechnoHub Google Sheets Export",
   "sheets": {
     "Sujets": [
@@ -967,7 +967,7 @@
         "mots_cles": "Panneau solaire, Énergie renouvelable, Pompe, Capteur de niveau, Algorigramme",
         "description": "Étude d'un conteneur autonome de production d'eau potable alimenté par panneaux solaires et éoliennes : association des sources d'énergie, hauteur de pompage et algorigramme de remplissage du réservoir.",
         "url_sujet": "https://eduscol.education.gouv.fr/sites/default/files/document/25-proscmeag1-a24pdf-124379.pdf",
-        "url_corrige": "",
+        "url_corrige": "https://sites.ac-corse.fr/techno/wp-content/uploads/sites/43/2024/02/2025-DNB-_Serie-Pro-avec-CORRECTION.pdf",
         "bareme": "25 pts",
         "theme_filtre": "Énergies & Environnement",
         "url_annexe": "",
@@ -1022,7 +1022,7 @@
         "description": "Suivi des performances athlétiques et des constantes vitales. Étude du capteur cardio optique, du GPS et de la communication sans fil.",
         "url_sujet": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/19307/19307-dnb-polynesie-montre-connectee.pdf",
         "url_corrige": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/19307/19307-dnb-correction-montre-connectee.pdf",
-        "bareme": "25 pts",
+        "bareme": "10 pts",
         "theme_filtre": "Santé & Sport",
         "url_annexe": "",
         "url_bareme": "",
@@ -1037,15 +1037,15 @@
         "serie": "Générale",
         "theme_principal": "Navigation autonome & Éco-conception",
         "mots_cles": "Scratch, Sonar, Navigation autonome, Chaîne d'énergie, Réforme 2027",
-        "description": "Drone marin de surface pour l'étude des fonds marins. Épreuve modèle 50 points selon les directives 2027 avec programmation et chaîne d'énergie.",
-        "url_sujet": "https://nuage02.apps.education.fr/index.php/s/wr9m5nwkMEq7W6s",
+        "description": "L'épreuve porte sur le drone océanique de surface DataXplorer™, un système autonome ou téléopéré utilisé en mer pour collecter des données océanographiques et cartographier les fonds marins. À travers quatre questions progressives s'appuyant sur quatre documents techniques, les élèves doivent d'abord trier les constituants du système (en distinguant chaîne d'énergie et chaîne d'information) pour représenter la chaîne d'énergie de déplacement sous forme de schéma-bloc. Ils doivent ensuite sélectionner un couple moteur-hélice en croisant un graphique et un tableau de caractéristiques afin de respecter deux exigences de vitesse minimale et de masse réduite, puis concevoir un protocole expérimental complet (schéma, liste de matériel et démarche rédigée) permettant de vérifier la précision du sonar à ultrasons. Enfin, la dernière partie évalue la programmation en demandant de compléter le programme de pilotage en mode autonome (en blocs ou en pseudocode) pour gérer l'alerte et le recul du drone face à un obstacle.",
+        "url_sujet": "https://nuage02.apps.education.fr/index.php/s/wr9m5nwkMEq7W6s?dir=/&editing=false&openfile=true",
         "url_corrige": "",
-        "bareme": "25 pts",
+        "bareme": "10 pts",
         "theme_filtre": "Robotique & Drones",
         "url_annexe": "",
         "url_bareme": "",
         "url_editable": "",
-        "connaissances_dnb": ""
+        "connaissances_dnb": "fonction technique, Critères de choix, critères de performance, schéma, graphique, algorithme, documentation technique, Grandeurs mesurées, protocole expérimental, instruments de mesure, capteurs, panneau solaire, Chaîne d'énergie, alimenter, distribuer, convertir, transmettre, batterie, moteur, motorisation, rotation, Chaîne d'information, acquisition, traitement, communication, transmission sans fil, Algorithmique, programmation, variables, instruction conditionnelle, Programmation des OST, programmation par blocs, validation"
       }
     ],
     "toulouse": [
