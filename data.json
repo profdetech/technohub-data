@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:39:53.104Z",
+  "updatedAt": "2026-12-12T07:54:36.110Z",
   "source": "TechnoHub Google Sheets Export",
   "sheets": {
     "Sujets": [
@@ -1004,7 +1004,7 @@
         "description": "Épreuve sur le vélo nautique Hydrofoiler. Analyse de la transmission de puissance, de la batterie lithium et de la gestion de l'assistance.",
         "url_sujet": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/19307/19307-diplome-national-du-brevet-2026-sciences-serie-generale-517688.pdf",
         "url_corrige": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/19307/19307-dnb-hydofoil-correction.pdf",
-        "bareme": "25 pts",
+        "bareme": "10 pts",
         "theme_filtre": "Mobilité & Transports",
         "url_annexe": "",
         "url_bareme": "",
