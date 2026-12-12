@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:24:15.144Z",
+  "updatedAt": "2026-12-12T07:35:04.915Z",
   "source": "TechnoHub Google Sheets Export",
   "sheets": {
     "Sujets": [
@@ -1019,7 +1019,7 @@
         "serie": "Générale",
         "theme_principal": "Santé connectée & IoT",
         "mots_cles": "Capteur cardiaque, GPS, Bluetooth, IoT, Chaîne d'information",
-        "description": "Suivi des performances athlétiques et des constantes vitales. Étude du capteur cardio optique, du GPS et de la communication sans fil.",
+        "description": "L'épreuve étudie une montre connectée utilisée en course à pied pour mesurer et afficher des données d'activité physique et de santé (nombre de pas, vitesse, fréquence cardiaque, localisation GPS, calories dépensées), puis les transmettre sans fil vers un smartphone ou un ordinateur. En six questions s'appuyant sur plusieurs documents techniques (schéma de la montre, tableau comparatif de liaisons sans fil, graphique de fréquence cardiaque et algorithme d'alerte), les élèves doivent identifier les fonctions accessibles au coureur, compléter la chaîne d'information du système, puis choisir et argumenter entre le Wi-Fi et le Bluetooth selon des critères de débit, de portée et de consommation électrique. Ils exploitent ensuite un graphique d'entraînement pour relever des grandeurs caractéristiques et vérifier par le calcul si l'objectif d'endurance sous le seuil anaérobie (150 bpm pendant au moins 75 % de la course) est atteint, avant de compléter le programme d'une nouvelle fonctionnalité d'alerte de dépassement de fréquence cardiaque.",
         "url_sujet": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/19307/19307-dnb-polynesie-montre-connectee.pdf",
         "url_corrige": "https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/concours-examens/19307/19307-dnb-correction-montre-connectee.pdf",
         "bareme": "10 pts",
@@ -1027,7 +1027,7 @@
         "url_annexe": "",
         "url_bareme": "",
         "url_editable": "",
-        "connaissances_dnb": ""
+        "connaissances_dnb": "fonction technique, contraintes, Critères de choix, critères de performance, schéma, graphique, algorithme, Grandeurs mesurées, capteurs, Chaîne d'information, acquisition, traitement, communication, calculs, débit, transmission sans fil, Bluetooth, Wi-Fi, Algorithmique, programmation, variables, instruction conditionnelle, Programmation des OST"
       },
       {
         "id": "TECH-2027-01",
@@ -1045,7 +1045,7 @@
         "url_annexe": "",
         "url_bareme": "",
         "url_editable": "",
-        "connaissances_dnb": "Fonctions, solutions, constituants de la chaine d’énergie, L’assemblage de constituants, La performance des OST, La programmation d’une nouvelle fonctionnalité"
+        "connaissances_dnb": "Fonctions, solutions, constituants de la chaine d’énergie, L’assemblage de constituants, La performance des OST, La programmation d’une nouvelle fonctionnalité, fonction technique, Critères de choix, critères de performance, schéma, graphique, algorithme, documentation technique, Grandeurs mesurées, protocole expérimental, instruments de mesure, capteurs, panneau solaire, Chaîne d'énergie, alimenter, distribuer, convertir, transmettre, batterie, moteur, motorisation, rotation, Chaîne d'information, acquisition, traitement, communication, transmission sans fil, Algorithmique, programmation, variables, instruction conditionnelle, Programmation des OST, programmation par blocs, validation"
       }
     ],
     "toulouse": [
